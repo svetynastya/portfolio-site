@@ -39,3 +39,17 @@ nav{gap:16px;font-size:12px;line-height:15px;margin-top:29.181px}nav a{padding:0
 }
 @media(max-width:380px){header{padding-inline:12px;gap:8px}header .brand{font-size:10px}nav{gap:10px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:after{transition:none!important;animation:none!important}.reveal.is-waiting{opacity:1;transform:none}.role:hover{translate:none;rotate:none}}
+
+/* Employee onboarding concept, December 2026. */
+.roles {
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+.role{flex-shrink:0;white-space:nowrap}.role-product{width:auto;padding-inline:20px}
+.onboarding-cover,
+.onboarding {
+  background-color: #ffac78;
+}.onboarding img{object-fit:contain}
+@media(max-width:640px){header{height:auto;min-height:76px;flex-wrap:wrap;justify-content:center;align-content:center;gap:12px;padding:18px 16px 0}header .brand{margin-top:0;font-size:12px}header nav{margin-top:0;gap:18px;font-size:12px}.hero{height:calc(377.686 * var(--u))}.role-product{padding-inline:14px}.roles{gap:8px}}
